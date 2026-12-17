@@ -8,6 +8,7 @@ I build AI agents, security tools, and small games from Bekasi, Indonesia. By da
 - 🏭 **AI QMS** — an AI Quality Management System on Atlassian Forge with Rovo agents. (Codegeist 2026)
 - ♻️ **WasteWise AI** — from waste recognition to intelligent circular economy. (Kiroween)
 - 🎮 **Warung Kopi Mamang** — a cozy isometric café tycoon game. (OpenGame)
+- 🎨 **Pigment & Current** — a painter-blend visual style skill for game assets and illustration, live on Agensi: https://www.agensi.io/skills/pigment-current-painter-blend-visual-style
 
 ## How I work
 
